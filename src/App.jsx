@@ -9,13 +9,13 @@ const CONFIG = {
   groomWhatsApp: "2347033216454",
   brideWhatsApp: "2347037474590",
   // Gift accounts. REPLACE THESE (delete the array items to hide the section).
-  accounts: [
-    { number: "8147932357", bank: "Opay", name: "Noah Alikeju Racheal" },
-  ],
+  // accounts: [
+  //   { number: "8147932357", bank: "Opay", name: "Noah Alikeju Racheal" },
+  // ],
   // music: "/assets/music.mp3",
   // photo: "/assets/rj27.jpg",
 
-  photo: import.meta.env.BASE_URL + "assets/rj27.jpg",
+  photo: import.meta.env.BASE_URL + "assets/couple.jpg",
   music: import.meta.env.BASE_URL + "assets/music.mp3",
 };
 
@@ -24,7 +24,7 @@ const EVENTS = [
     key: "trad", title: "Traditional Wedding",
     start: "2027-04-23T14:00", end: "2027-04-23T18:00",
     date: "Friday, 23rd April 2027", time: "2:00 PM",
-    venue: "Late Sani Noah Oguh (Rtd) compound, close to Aso C Jumat Mosque, Nyanya, Abuja",
+    venue: "Late Sani Noah Oguh (Rtd) compound, close to Aso C Jumat Mosque, Area B Road, Nyanya, Abuja",
   },
   {
     key: "church", title: "Church Wedding",
@@ -106,12 +106,12 @@ function CopyRow({ acc }) {
     }
     setDone(true); setTimeout(() => setDone(false), 2000);
   };
-  return (
-    <div className="acct">
-      <button onClick={copy} className="copy">{done ? "Copied" : "Copy"}</button>
-      <div><strong>{acc.number}</strong><span>{acc.bank} · {acc.name}</span></div>
-    </div>
-  );
+  // return (
+  //   <div className="acct">
+  //     <button onClick={copy} className="copy">{done ? "Copied" : "Copy"}</button>
+  //     <div><strong>{acc.number}</strong><span>{acc.bank} · {acc.name}</span></div>
+  //   </div>
+  // );
 }
 
 export default function App() {
@@ -252,10 +252,10 @@ export default function App() {
             </div>
             {rsvp && <p className="it wine" role="status">{rsvp === "yes" ? "We can’t wait to celebrate with you!" : "You will be missed. Thank you for letting us know."}</p>}
 
-            {CONFIG.accounts.length > 0 && (<>
+            {/* {CONFIG.accounts.length > 0 && (<>
               {CONFIG.accounts.map((a) => <CopyRow key={a.number + a.bank} acc={a} />)}
               <p className="tiny">Tap Copy to save an account number.</p>
-            </>)}
+            </>)} */}
 
             <h4 className="wa-h">Questions? Chat with us on WhatsApp</h4>
             <p className="tiny">Tapping below opens WhatsApp. It does not submit your RSVP.</p>
