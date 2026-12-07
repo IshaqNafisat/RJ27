@@ -24,13 +24,13 @@ const EVENTS = [
     key: "trad", title: "Traditional Wedding",
     start: "2027-04-23T14:00", end: "2027-04-23T18:00",
     date: "Friday, 23rd April 2027", time: "2:00 PM",
-    venue: "Late Sani Noah Oguh (Rtd) compound, close to Aso C Jumat Mosque, Area B Road, Nyanya, Abuja",
+    venue: "Late Sani Noah Oguh (Rtd) compound, close to Aso C Jumat Mosque, Nyanya, Abuja",
   },
   {
     key: "church", title: "Church Wedding",
     start: "2027-04-24T10:00", end: "2027-04-24T14:00",
     date: "Saturday, 24th April 2027", time: "10:00 AM",
-    venue: "United Evangelical Church, Nyanya, Abuja",
+    venue: "United Evangelical Church, Area B last road, Nyanya, Abuja",
   },
 ];
 const TARGET = new Date("2027-04-23T14:00:00+01:00").getTime();
@@ -214,7 +214,8 @@ export default function App() {
             ))}
             <div className="event">
               <Pill>Reception</Pill>
-              <p className="it">(The venue will be added later)</p>
+              <p className="it">Caledave Luxury Lodge.
+              Phase 2, Area C Extension, along Angwadadi road, Nyanya, Abuja</p>
             </div>
             <button className="btn wine-btn" onClick={downloadICS}>Add to Calendar</button>
 
