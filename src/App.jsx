@@ -264,7 +264,8 @@ export default function App() {
               <a className="btn wine-btn" href={waLink(CONFIG.groomWhatsApp)} target="_blank" rel="noreferrer">Contact the Groom</a>
               <a className="btn wine-btn" href={waLink(CONFIG.brideWhatsApp)} target="_blank" rel="noreferrer">Contact the Bride</a>
             </div>
-            <p>Prefer to call? <a className="link" href={`tel:${localPhone(CONFIG.groomWhatsApp)}`}>{localPhone(CONFIG.groomWhatsApp)}</a> · <a className="link" href={`tel:${localPhone(CONFIG.brideWhatsApp)}`}>{localPhone(CONFIG.brideWhatsApp)}</a></p>
+            <p>Prefer to call? <a className="link" href={`tel:${localPhone(CONFIG.groomWhatsApp)}`}>{localPhone(CONFIG.groomWhatsApp)}</a> · <a className="link" href={`tel:${localPhone(CONFIG.brideWhatsApp)}`}>{localPhone(CONFIG.brideWhatsApp)}</a>.
+            <p><a className="link" href={`tel:${localPhone(`07036969439`)}`}>{localPhone(`07036969439`)}</a></p></p>
           </Reveal>
         </section>
       </main>
