@@ -8,6 +8,7 @@ const CONFIG = {
   // WhatsApp numbers: country code, no "+" or spaces. REPLACE THESE.
   groomWhatsApp: "2347033216454",
   brideWhatsApp: "2347037474590",
+  BuhariNo: "2347036969439",
   // Gift accounts. REPLACE THESE (delete the array items to hide the section).
   // accounts: [
   //   { number: "8147932357", bank: "Opay", name: "Noah Alikeju Racheal" },
@@ -265,7 +266,7 @@ export default function App() {
               <a className="btn wine-btn" href={waLink(CONFIG.brideWhatsApp)} target="_blank" rel="noreferrer">Contact the Bride</a>
             </div>
             <p>Prefer to call? <a className="link" href={`tel:${localPhone(CONFIG.groomWhatsApp)}`}>{localPhone(CONFIG.groomWhatsApp)}</a> · <a className="link" href={`tel:${localPhone(CONFIG.brideWhatsApp)}`}>{localPhone(CONFIG.brideWhatsApp)}</a>.
-            <p><a className="link" href={`tel:${localPhone(`07036969439`)}`}>{localPhone(`07036969439`)}</a></p></p>
+            <p><a className="link" href={`tel:${localPhone(CONFIG.BuhariNo)}`}>{localPhone(CONFIG.BuhariNo)}</a></p></p>
           </Reveal>
         </section>
       </main>
